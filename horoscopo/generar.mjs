@@ -19,6 +19,8 @@ import { generarRespaldo } from './respaldo.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ARCH_HOY = path.join(DIR, 'hoy.json');
+const DIR_DIAS = path.join(DIR, 'dias'); // un archivo por día: dias/2026-11-30.json
+const ARCH_DIA = f => path.join(DIR_DIAS, f + '.json');
 const ARCH_HIST = path.join(DIR, 'historial.json');
 const ZONA = 'America/Lima';
 const DIAS_HISTORIAL = 30;
@@ -292,8 +294,14 @@ ${consejos.length ? 'Consejos ya usados (no los repitas ni parafrasees): ' + con
 
 /* ---------- Principal ---------- */
 async function main(){
-  const previo = leerJSON(ARCH_HOY, null);
-  if(previo && previo.fecha === FECHA && !args.forzar){ console.log(`Ya existe el horóscopo del ${FECHA}. Usa --forzar para rehacerlo.`); return; }
+  const esHoy = FECHA === fechaLima(0);
+  const yaHecho = leerJSON(ARCH_DIA(FECHA), null) || (leerJSON(ARCH_HOY, null)?.fecha === FECHA ? leerJSON(ARCH_HOY, null) : null);
+  if(yaHecho && !args.forzar){
+    // Si se generó por adelantado ayer, hoy solo se copia a hoy.json
+    if(esHoy && leerJSON(ARCH_HOY, null)?.fecha !== FECHA){ fs.writeFileSync(ARCH_HOY, JSON.stringify(yaHecho, null, 2) + '\n'); console.log(`El del ${FECHA} ya estaba hecho; se copió a hoy.json`); }
+    else console.log(`Ya existe el horóscopo del ${FECHA}. Usa --forzar para rehacerlo.`);
+    return;
+  }
 
   console.log(`Horóscopo del ${FECHA}`);
   const cieloHoy = cielo(FECHA);
@@ -355,13 +363,17 @@ async function main(){
   });
 
   const salida = { fecha: FECHA, generado: new Date().toISOString(), fuente, cielo: cieloHoy, horoscopos };
-  fs.writeFileSync(ARCH_HOY, JSON.stringify(salida, null, 2) + '\n');
+  fs.mkdirSync(DIR_DIAS, { recursive: true });
+  fs.writeFileSync(ARCH_DIA(FECHA), JSON.stringify(salida, null, 2) + '\n');
+  if(esHoy) fs.writeFileSync(ARCH_HOY, JSON.stringify(salida, null, 2) + '\n');
+  // Se guardan solo los últimos 14 días
+  for(const f of fs.readdirSync(DIR_DIAS)) if(f.endsWith('.json') && (new Date(FECHA) - new Date(f.slice(0, 10))) / 864e5 > 14) fs.unlinkSync(path.join(DIR_DIAS, f));
 
   historial.dias.unshift({ fecha: FECHA, signos: Object.fromEntries(horoscopos.map(h => [h.signo, { ...h, signo: undefined, fecha: undefined, temas: resultado[h.signo].temas }])) });
   historial.dias = historial.dias.sort((a, b) => a.fecha < b.fecha ? 1 : -1).slice(0, DIAS_HISTORIAL);
   fs.writeFileSync(ARCH_HIST, JSON.stringify(historial) + '\n');
 
-  console.log(`Listo: hoy.json (${fuente}). Ejemplo, ${horoscopos[0].signo}: ${horoscopos[0].consejo}`);
+  console.log(`Listo: ${FECHA}${esHoy ? " (también en hoy.json)" : ""}, fuente ${fuente}. Ejemplo, ${horoscopos[0].signo}: ${horoscopos[0].consejo}`);
 }
 
 main().catch(e => { console.error(e); process.exit(1); });

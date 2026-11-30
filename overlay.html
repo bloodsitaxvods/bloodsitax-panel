@@ -1465,15 +1465,12 @@ function dibujarHoroscopo(c, e){
 
 // Formato del generador diario: Amor (con pareja / sin pareja), Dinero/Trabajo, Salud/Bienestar, Consejo y Números
 function dibujarHoroscopoDiario(c, d, h){
+  // Solo se muestran el signo, el amor, el trabajo y la salud (el JSON trae también consejo y números, pero no se usan)
   const p = (t, x) => x ? `<div><h4>${t}</h4><p>${esc(x)}</p></div>` : '';
-  const nums = lista(h.numeros || []);
   c.innerHTML = `<div class="horo">
-    <div class="horo-cab"><div><div class="horo-signo">${esc(d.signo)}</div></div>
-      ${d.fecha ? `<div class="horo-clave">${esc(fechaBonita(d.fecha))}</div>` : ''}</div>
+    <div class="horo-cab"><div><div class="horo-signo">${esc(d.signo)}</div></div></div>
     ${h.amorP || h.amorS ? `<section><h3>Amor</h3><div class="horo-amor">${p('Si tienes pareja', h.amorP)}${p('Si no tienes pareja', h.amorS)}</div></section>` : ''}
     <div class="horo-dos">${p('Dinero / Trabajo', h.dinero)}${p('Salud / Bienestar', h.salud)}</div>
-    ${h.consejo ? `<p class="horo-consejo"><b>Consejo del día</b>${esc(h.consejo)}</p>` : ''}
-    ${nums.length ? `<div class="horo-suerte"><span><b>Números de la suerte</b>${esc(nums.join(', '))}</span></div>` : ''}
   </div>`;
   const el = c.firstChild;
   for(let k = 1; el.scrollHeight > el.clientHeight + 1 && k > .45; ){ k -= .04; el.style.setProperty('--k', k.toFixed(2)); }
