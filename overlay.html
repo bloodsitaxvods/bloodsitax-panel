@@ -1472,8 +1472,12 @@ function dibujarHoroscopoDiario(c, d, h){
     ${h.amorP || h.amorS ? `<section><h3>Amor</h3><div class="horo-amor">${p('Si tienes pareja', h.amorP)}${p('Si no tienes pareja', h.amorS)}</div></section>` : ''}
     <div class="horo-dos">${p('Dinero / Trabajo', h.dinero)}${p('Salud / Bienestar', h.salud)}</div>
   </div>`;
+  // La letra se ajusta sola: empieza grande y baja hasta que todo quepa en el recuadro.
+  // Para letra más grande, agranda el recuadro desde el panel.
   const el = c.firstChild;
-  for(let k = 1; el.scrollHeight > el.clientHeight + 1 && k > .45; ){ k -= .04; el.style.setProperty('--k', k.toFixed(2)); }
+  if(!el.clientHeight) return;
+  let k = 2.2; el.style.setProperty('--k', k);
+  while(el.scrollHeight > el.clientHeight + 1 && k > .45){ k -= .03; el.style.setProperty('--k', k.toFixed(2)); }
 }
 
 /* ---------- Tipos de elemento ---------- */
