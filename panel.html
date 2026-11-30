@@ -3038,7 +3038,8 @@ const Horo = {
     const est = document.querySelector('[data-horo-estado]');
     if(est) est.textContent = 'Buscando el horóscopo de hoy...';
     return this.guardar(async () => {
-      const urls = [new URL('horoscopo/hoy.json', location.href).href, HORO_RAW];
+      const dia = `horoscopo/dias/${hoyLima()}.json`;
+      const urls = [new URL(dia, location.href).href, HORO_RAW.replace('horoscopo/hoy.json', dia), new URL('horoscopo/hoy.json', location.href).href, HORO_RAW];
       for(const u of urls){
         try{ const r = await fetch(u + '?t=' + Date.now(), { cache:'no-store' }); if(r.ok) return await r.text(); }catch{}
       }
