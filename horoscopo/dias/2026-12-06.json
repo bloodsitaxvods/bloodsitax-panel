@@ -1,0 +1,227 @@
+{
+  "fecha": "2026-12-06",
+  "generado": "2026-12-05T10:34:03.329Z",
+  "fuente": "gemini",
+  "cielo": {
+    "posiciones": {
+      "Sol": "Sagitario",
+      "Luna": "Escorpio",
+      "Mercurio": "Sagitario",
+      "Venus": "Escorpio",
+      "Marte": "Virgo",
+      "Júpiter": "Leo",
+      "Saturno": "Aries"
+    },
+    "retrogrados": [
+      "Saturno"
+    ],
+    "fase": "luna menguante",
+    "luna_cambia": ""
+  },
+  "horoscopos": [
+    {
+      "signo": "Aries",
+      "fecha": "2026-12-06",
+      "amor_pareja": "Comprender la dinámica de una relación implica aceptar que las diferencias enriquecen los días compartidos. Esa manía de tu pareja por revisar dos veces cada billete de tren antes de salir por fin cobra sentido cuando notas la paz que aporta a los viajes largos. Dedica la tarde a conversar sobre planes futuros mientras preparan una cena ligera sin prisas.",
+      "amor_soltero": "Cargas con el peso de una decepción anterior que te impide mirar a los ojos a quienes se acercan con buenas intenciones. Alguien que te observa con admiración desde la primera fila del curso sabatino intentará iniciar una charla casual junto a la cafetera. Deja de lado la coraza defensiva y responde con una sonrisa sincera.",
+      "dinero_trabajo": "Aceptar todas las tareas que llegan a tu mesa solo destruye tu rendimiento y tu concentración. Pon límites claros en esa reunión de mediodía y rechaza los encargos que excedan tus responsabilidades habituales para evitar un colapso inminente.",
+      "salud": "La sequedad en la piel y la tensión acumulada en los hombros durante las largas horas frente a la computadora pasarán factura si no descansas. Detén la marcha a mitad de la tarde, hidrata tu cuerpo con agua fresca y realiza estiramientos suaves en la espalda.",
+      "consejo": "Ninguna montaña se conquista dando saltos al vacío, sino apoyando cada bota con absoluta firmeza en la roca.",
+      "numeros": [
+        17,
+        20,
+        23,
+        44,
+        48,
+        49
+      ]
+    },
+    {
+      "signo": "Tauro",
+      "fecha": "2026-12-06",
+      "amor_pareja": "Posees una paciencia inagotable para sostener el hogar, pero tu compañero necesita un gesto espontáneo que demuestre tu afecto sin condiciones. Propón dar un paseo nocturno por el barrio de la infancia para redescubrir juntos aquel viejo café donde empezó todo.",
+      "amor_soltero": "Idealizar a los nuevos conocidos suele terminar en desilusiones innecesarias cuando descubres la realidad cotidiana de cada quien. Alguien del pasado reaparecerá con un mensaje breve que pondrá a prueba tu memoria emocional; mantén los pies en el suelo y observa los hechos antes de ilusionarte.",
+      "dinero_trabajo": "Acumular pequeños gastos diarios sin control te dejará sin fondos cuando llegue la oportunidad de adquirir esa herramienta indispensable para tu estudio. Revisa con atención el estado de tus cuentas y aparta una cantidad fija antes de salir de compras.",
+      "salud": "El bienestar emocional depende en gran medida de permitirte recibir el apoyo de quienes te rodean sin sentir que eres una carga. Llama a ese amigo de confianza y desahoga tus preocupaciones mientras toman una infusión caliente.",
+      "consejo": "Siembra constancia en los pequeños detalles diarios y verás cómo el futuro florece sin sobresaltos.",
+      "numeros": [
+        1,
+        5,
+        6,
+        14,
+        31,
+        45
+      ]
+    },
+    {
+      "signo": "Géminis",
+      "fecha": "2026-12-06",
+      "amor_pareja": "Una charla espontánea sobre los primeros meses de relación encenderá una chispa entrañable cuando menos lo esperes en medio de la tarde. Deja de lado las pantallas y propón un recorrido a pie por el barrio donde dieron sus primeros paseos juntos. Esa caminata sin rumbo fijo devolverá la ligereza que tanto extrañan en el trato cotidiano.",
+      "amor_soltero": "Tu mente funciona como una radio sintonizada en tres frecuencias distintas que te impide escuchar la única melodía que importa hoy. Alguien intentará iniciar una charla casual en la fila del supermercado y tú estarás demasiado ocupado mirando el teléfono. Guarda el aparato en el bolsillo y responde con una sonrisa amplia.",
+      "dinero_trabajo": "Tu talento con las palabras actúa como una llave maestra capaz de abrir puertas que parecían cerradas con siete llaves en el ámbito profesional. En la próxima reunión de equipo, defiende tu propuesta económica con datos claros y sin pedir disculpas por tu valor. Exige lo que corresponde a tu esfuerzo actual antes de que aceptes contratos desfavorables.",
+      "salud": "La ansiedad acumulada actúa como un nudo marinero que aprieta el diafragma cada vez que intentas concentrarte en tus tareas. Detén todo lo que haces, cierra los ojos e imagina que exhalas un humo gris cada vez que respiras hondo. Repite este ejercicio tres veces consecutivas antes de abrir cualquier correo electrónico nuevo.",
+      "consejo": "Elige siempre la claridad de una respuesta directa frente al laberinto de las palabras vacías.",
+      "numeros": [
+        5,
+        6,
+        15,
+        20,
+        24,
+        36
+      ]
+    },
+    {
+      "signo": "Cáncer",
+      "fecha": "2026-12-06",
+      "amor_pareja": "Defender el espacio personal de cada uno resulta vital para evitar roces innecesarios en la convivencia diaria. Si insistes en controlar cada movimiento de tu pareja, terminarás ahogando el afecto que tanto te costó construir. Permite que esa persona pase la tarde a solas con sus pasatiempos mientras tú disfrutas de un buen libro.",
+      "amor_soltero": "Insistir en retener a quien ya demostró desinterés solo prolonga un sufrimiento que puedes cortar hoy mismo. Bloquea ese contacto telefónico que tanto daño te causa y enfoca toda tu energía en terminar aquel proyecto creativo que tenías olvidado en el cajón.",
+      "dinero_trabajo": "Tu talento para coordinar grupos brilla con fuerza cuando decides compartir las responsabilidades en lugar de cargar con todo el peso sobre tus hombros. Organiza una reunión breve por la mañana y delega tareas específicas a cada compañero.",
+      "salud": "Aunque la tristeza intente ganar terreno en tu mente, tu cuerpo responde de inmediato al estímulo de una buena carcajada compartida. Llama por teléfono a ese familiar gracioso que siempre te arranca una sonrisa antes de acostarte.",
+      "consejo": "Camina con paso firme hacia adelante y no mires atrás ni siquiera para saludar a los fantasmas del ayer.",
+      "numeros": [
+        8,
+        9,
+        21,
+        28,
+        40,
+        43
+      ]
+    },
+    {
+      "signo": "Leo",
+      "fecha": "2026-12-06",
+      "amor_pareja": "Arrastras un cansancio acumulado que se nota en cada respuesta cortante que le das a tu pareja al llegar a casa. Detén la marcha y propón una cena sencilla en la cocina, sin pantallas de por medio, para recuperar la complicidad que la rutina diaria ha intentado apagar lentamente.",
+      "amor_soltero": "Brillas con una luz propia que atrae miradas incluso cuando prefieres pasar desapercibida o desapercibido en el transporte público. Da ese paso pendiente y acércate a saludar a esa persona que te mira de reojo desde hace varias semanas.",
+      "dinero_trabajo": "La vida exige a veces dejar el protagonismo de lado para atender los cimientos que sostienen todo tu esfuerzo diario. En esa reunión importante de hoy, escucha con atención antes de proponer tus ideas y anota cada instrucción que recibas sin dudar.",
+      "salud": "El estrés cotidiano se instala sin avisar en la zona del cuello y los hombros, convirtiendo cada movimiento en una molestia constante. Libera esa carga emocional compartiendo lo que te preocupa con alguien de confianza antes de que termine la jornada.",
+      "consejo": "Atiende primero las raíces de tus pendientes y los frutos crecerán sin necesidad de forzar el tiempo.",
+      "numeros": [
+        7,
+        14,
+        18,
+        30,
+        39,
+        49
+      ]
+    },
+    {
+      "signo": "Virgo",
+      "fecha": "2026-12-06",
+      "amor_pareja": "El orgullo funciona como un ladrillo más en el muro invisible que levantas cada vez que surge una pequeña discusión doméstica. Suelta esa coraza innecesaria y dile con total sinceridad a tu pareja qué es lo que realmente necesitas de su parte hoy.",
+      "amor_soltero": "Mientras buscas la perfección en cada detalle, la vida te sorprende con encuentros auténticos en los lugares más cotidianos e inesperados. Abre los ojos y permite que la espontaneidad gane terreno frente a tus planes rígidos.",
+      "dinero_trabajo": "Los planes detallados sirven de poco si te niegas a adaptarte a los cambios repentinos que surgen en tu entorno laboral. Revisa tus prioridades actuales y descarta aquello que solo consume tu tiempo sin ofrecerte ningún resultado útil.",
+      "salud": "Posees una constancia admirable para cumplir con tus obligaciones diarias, pero tus ojos acusan el desgaste de tantas horas frente a las pantallas. Aparta la mirada hacia el horizonte durante cinco minutos cada hora para relajar la vista y respirar hondo.",
+      "consejo": "Desconecta la mirada de la pantalla y recupera la nitidez del mundo real.",
+      "numeros": [
+        2,
+        4,
+        7,
+        21,
+        27,
+        47
+      ]
+    },
+    {
+      "signo": "Libra",
+      "fecha": "2026-12-06",
+      "amor_pareja": "¿Has notado cómo un simple abrazo apretado al llegar a casa disuelve cualquier discusión acumulada durante la jornada laboral? Deja de lado los reproches pendientes y acércate a tu pareja con la intención genuina de regalarle una caricia tierna en el rostro mientras miran la televisión.",
+      "amor_soltero": "Una persona desconocida te pedirá indicaciones en la parada del autobús y esa breve charla casual se convertirá en el inicio de algo interesante. Acepta tomar un café rápido en la esquina y permite que la curiosidad guíe tus pasos hacia nuevos horizontes.",
+      "dinero_trabajo": "La incertidumbre económica que arrastras desde la semana pasada proviene de dudar constantemente de tu propia experiencia profesional. Confía en los conocimientos que adquiriste tras años de práctica y presenta ese informe sin temores.",
+      "salud": "La falta de descanso nocturno y las malas posturas frente al escritorio están pasando factura en tus cervicales. Oblígate a apagar el teléfono una hora antes de dormir y practica estiramientos en el suelo para liberar la tensión acumulada.",
+      "consejo": "Guarda tus mejores palabras para quienes demuestran con hechos que valoran tu presencia.",
+      "numeros": [
+        1,
+        21,
+        25,
+        30,
+        41,
+        48
+      ]
+    },
+    {
+      "signo": "Escorpio",
+      "fecha": "2026-12-06",
+      "amor_pareja": "La intensidad con la que buscas respuestas choca frontalmente con la necesidad de tu pareja de tener su propio espacio de tranquilidad. Escucha el límite que esa persona te marca hoy sin interpretarlo como un rechazo a tu cariño.",
+      "amor_soltero": "¿Acaso te tienta la idea de rechazar esa invitación grupal por pereza a salir de casa esta noche? Acepta el plan sin dudar, porque entre risas compartidas podrías conectar con alguien que comparta tus mismos intereses ocultos.",
+      "dinero_trabajo": "Un correo importante llegará a primera hora para confirmar los detalles de ese nuevo reto profesional que tanto esperabas. Confía plenamente en tu trayectoria y responde con seguridad para asegurar un trato favorable en el largo plazo.",
+      "salud": "¿Te has fijado cómo las cenas pesadas afectan directamente tu descanso nocturno y tu estado de ánimo matutino? Sustituye los alimentos grasosos de la noche por una infusión tibia y una cena ligera para cuidar tu bienestar interior.",
+      "consejo": "Prepara una infusión tibia al caer la tarde para despedir las tensiones del día.",
+      "numeros": [
+        13,
+        14,
+        18,
+        41,
+        43,
+        47
+      ]
+    },
+    {
+      "signo": "Sagitario",
+      "fecha": "2026-12-06",
+      "amor_pareja": "El equilibrio entre mantener una individualidad sana y compartir la vida en común requiere un esfuerzo consciente diario. Tu pareja reclamará un momento de soledad mientras tú prefieres planear una salida juntos al cine o al teatro. Respetar esa distancia momentánea fortalece los lazos afectivos de manera profunda. Quien sabe dar espacio al otro construye un hogar más sólido y duradero.",
+      "amor_soltero": "¿Aceptaras salir a tomar un café con ese conocido que te escribió por redes sociales a pesar de la pereza? Salir de tu zona de confort habitual abre puertas a conexiones inesperadas que alegrarán tus próximos días. Deja de sobrepensar cada detalle y atrévete a vivir la experiencia sin expectativas rígidas.",
+      "dinero_trabajo": "Revisar los contratos con atención evita dolores de cabeza futuros, mientras que posponer las firmas solo atrae retrasos innecesarios. Organiza tus pendientes administrativos por orden de prioridad absoluta desde primera hora de la mañana. Atiende ese papeleo pendiente hoy mismo para liberar espacio mental de cara al fin de semana.",
+      "salud": "Un fuerte dolor de cabeza aparecerá pasado el mediodía debido a la falta de hidratación adecuada durante tus horas de trabajo. Bebe dos vasos grandes de agua fresca cada tres horas y descansa cinco minutos cerrando los ojos frente a la ventana. El bienestar emocional mejora notablemente cuando dejas de cargar con problemas ajenos y priorizas tu propia paz interior.",
+      "consejo": "Bebe un vaso grande de agua antes de cada comida para reconectar con tu cuerpo y mantener la mente clara todo el día.",
+      "numeros": [
+        11,
+        20,
+        25,
+        30,
+        33,
+        42
+      ]
+    },
+    {
+      "signo": "Capricornio",
+      "fecha": "2026-12-06",
+      "amor_pareja": "Tu proverbial capacidad para sostener la estabilidad en el hogar merece un reconocimiento especial, pero hoy requiere un gesto espontáneo que rompa la rigidez habitual. Envía un mensaje cariñoso a tu pareja mientras ambos trabajan y proponle cenar algo diferente sin planificarlo demasiado. Pequeños detalles imprevistos renuevan la complicidad y disipan cualquier nube gris en la relación.",
+      "amor_soltero": "El desinterés aparente de alguien que te importa no define tu valor ni merece que gastes energía intentando adivinar sus motivos. Mantén la calma y concéntrate en tus propios proyectos personales mientras el tiempo pone cada cosa en su lugar. Esperar una señal que no llega solo frena tu avance hacia nuevos horizontes afectivos.",
+      "dinero_trabajo": "Tu talento para organizar presupuestos y estructurar tareas funciona como un mapa preciso en medio del caos laboral. Ordena tu agenda semanal antes de que la acumulación de correos electrónicos te gane la partida y nuble tu visión estratégica. Prioriza las urgencias financieras y delega aquello que no requiera tu intervención directa.",
+      "salud": "¿Has notado ese entumecimiento en las manos y la pesadez en las piernas tras tantas horas frente al ordenador? Sal a caminar bajo el sol durante veinte minutos a mediodía para activar la circulación y despejar las ideas oscuras. Permitir que la luz natural caliente tu piel disipará el estrés acumulado en el pecho.",
+      "consejo": "Dedica diez minutos exactos al mediodía a estirar las piernas sin mirar pantallas para liberar tensiones.",
+      "numeros": [
+        11,
+        16,
+        17,
+        28,
+        30,
+        36
+      ]
+    },
+    {
+      "signo": "Acuario",
+      "fecha": "2026-12-06",
+      "amor_pareja": "Discutir por asuntos menores suele ser la forma en que la rutina busca llamar la atención cuando falta diálogo profundo. Una diferencia de opiniones sobre la organización del hogar terminará acercándote a tu pareja si cedes un poco en tu postura inicial. Escucha con atención lo que esa persona necesita expresar y encontrarán un punto medio muy satisfactorio.",
+      "amor_soltero": "Una señal muy clara que llevas semanas ignorando respecto a una amistad cercana se hará evidente durante una charla casual esta tarde. Abre los ojos ante la realidad de ese vínculo y decide si prefieres mantener las cosas como están o dar un paso al costado. Atiende esa corazonada interna sin miedo a los cambios inevitables.",
+      "dinero_trabajo": "El esfuerzo constante que has venido realizando durante las últimas semanas por fin comenzará a dar frutos visibles en tu entorno profesional. Recibirás un comentario positivo de alguien con autoridad que validará tu dedicación en ese proyecto tan complejo. Mantén el ritmo actual y celebra este pequeño triunfo con moderación.",
+      "salud": "Reírte más a carcajadas con una serie cómica o recordando una anécdota familiar liberará la tensión acumulada en tu diafragma de inmediato. Cuidado con reprimir lo que sientes por temor a mostrarte vulnerable ante los demás. Suelta el control por unas horas y permite que la ligereza devuelva la sonrisa a tu rostro.",
+      "consejo": "Cultiva la ligereza mental porque tomarte todo con demasiada seriedad agota tus reservas de alegría.",
+      "numeros": [
+        10,
+        12,
+        25,
+        33,
+        37,
+        48
+      ]
+    },
+    {
+      "signo": "Piscis",
+      "fecha": "2026-12-06",
+      "amor_pareja": "¿Por qué buscar grandes demostraciones de afecto cuando un detalle pequeño vale más que cualquier regalo costoso? Deja una nota escrita a mano en la taza de café de tu pareja antes de salir hacia tus obligaciones. Ese simple gesto encenderá una chispa de ternura y recordará a ambos la solidez de su vínculo.",
+      "amor_soltero": "Alguien de tu entorno cercano, que hasta ahora veías solo como una amistad, te mirará de una forma distinta durante un café casual. Entre la tentación de arriesgarte y la prudencia de conservar las cosas como están, la balanza se inclinará hacia la complicidad. Date la oportunidad de descubrir qué hay más allá de esa frontera.",
+      "dinero_trabajo": "Atraviesas una etapa donde la dispersión te juega malas bromas con las fechas de entrega y los presupuestos asignados. Trabaja en equipo en lugar de intentar abarcar todo tú solo durante la jornada matutina. Pide ayuda a tus compañeros para revisar las cifras y terminarás las tareas con mucha más eficiencia.",
+      "salud": "La mente humana necesita pausas conscientes para no naufragar en un mar de pensamientos repetitivos y agotadores. Moverte al ritmo de tu música favorita en la sala de casa durante diez minutos transformará tu estado de ánimo por completo. Mueve cada articulación con suavidad y deja que la energía circule sin bloqueos.",
+      "consejo": "Prefiere la sinceridad amable antes que el silencio cómplice que solo alimenta malentendidos.",
+      "numeros": [
+        10,
+        16,
+        17,
+        20,
+        22,
+        40
+      ]
+    }
+  ]
+}
