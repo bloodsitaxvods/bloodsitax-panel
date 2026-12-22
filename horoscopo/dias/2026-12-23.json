@@ -1,0 +1,227 @@
+{
+  "fecha": "2026-12-23",
+  "generado": "2026-12-22T08:53:34.312Z",
+  "fuente": "mixto",
+  "cielo": {
+    "posiciones": {
+      "Sol": "Capricornio",
+      "Luna": "Géminis",
+      "Mercurio": "Sagitario",
+      "Venus": "Escorpio",
+      "Marte": "Virgo",
+      "Júpiter": "Leo",
+      "Saturno": "Aries"
+    },
+    "retrogrados": [
+      "Júpiter"
+    ],
+    "fase": "luna llena",
+    "luna_cambia": "la Luna pasa de Géminis a Cáncer"
+  },
+  "horoscopos": [
+    {
+      "signo": "Aries",
+      "fecha": "2026-12-23",
+      "amor_pareja": "La fase de luna llena te invita a revisar qué cosas sostienes por costumbre y cuáles por amor. Un poco de humor a tiempo desarma tensiones que parecían enormes. Toma nota de lo que aprendas: te va a servir más adelante.",
+      "amor_soltero": "La fase de luna llena remueve emociones viejas y te recuerda qué es lo que de verdad buscas. Ir con calma no es perder el tiempo, es elegir mejor. Hoy cierra una puerta para que pueda abrirse otra.",
+      "dinero_trabajo": "Nada cae del cielo: lo que quieres cobrar mañana se trabaja hoy. Piensa dos veces antes de esa compra que se siente urgente. La constancia hoy pesa más que el talento.",
+      "salud": "Con el Sol en Capricornio, tu energía sube y baja más de lo normal. Respira hondo antes de reaccionar ante lo que te moleste. Dormir bien hoy es la mejor inversión para mañana.",
+      "consejo": "Lo que no depende de ti, suéltalo antes de que te pese.",
+      "numeros": [
+        4,
+        13,
+        16,
+        28,
+        29,
+        45
+      ]
+    },
+    {
+      "signo": "Tauro",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Con la Luna en Géminis, lo que callaste estos días pide salir, aunque sea despacio. Lo que para ti es un detalle menor, para la otra persona puede ser una herida abierta. Respeta sus tiempos y verás cómo vuelve a ti con más ganas.",
+      "amor_soltero": "La Luna en Géminis te pone más magnético de lo normal, y alguien lo va a notar. Las coincidencias existen, pero hay que moverse para que se conviertan en algo. Mantén los ojos abiertos: alguien te está mirando más de lo que crees.",
+      "dinero_trabajo": "Revisa tus gastos hormiga: ahí se te está escapando más de lo que crees. Pide lo que vale tu trabajo, sin disculparte por ello. Cuida tu dinero como cuidas tu tiempo.",
+      "salud": "Llevas tiempo posponiendo algo que tu salud agradecería. Busca un rato de sol o de aire fresco, aunque sea en la ventana. Escúchate antes de que te tengas que detener a la fuerza.",
+      "consejo": "Hoy escucha más de lo que hablas.",
+      "numeros": [
+        12,
+        29,
+        38,
+        40,
+        46,
+        49
+      ]
+    },
+    {
+      "signo": "Géminis",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Hoy notarás que tu pareja necesita más espacio del que suele pedir. Un poco de humor a tiempo desarma tensiones que parecían enormes. Lo que siembres hoy en esa relación lo vas a cosechar pronto.",
+      "amor_soltero": "Una amistad de años empieza a sentirse distinta, y no sabes bien qué hacer con eso. Si te gusta, dilo; quedarte con la duda pesa más que un no. Mantén los ojos abiertos: alguien te está mirando más de lo que crees.",
+      "dinero_trabajo": "Nada cae del cielo: lo que quieres cobrar mañana se trabaja hoy. Aprender algo nuevo, aunque sea un rato, te abre puertas a mediano plazo. Lo que hoy parece lento, mañana se nota.",
+      "salud": "Llevas tiempo posponiendo algo que tu salud agradecería. Busca un rato de sol o de aire fresco, aunque sea en la ventana. Escúchate antes de que te tengas que detener a la fuerza.",
+      "consejo": "Tu calma también es una forma de poder.",
+      "numeros": [
+        2,
+        12,
+        15,
+        27,
+        37,
+        41
+      ]
+    },
+    {
+      "signo": "Cáncer",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Con la Luna en Géminis, lo que callaste estos días pide salir, aunque sea despacio. Cuidado con confundir cansancio con desinterés: no son lo mismo. Lo que siembres hoy en esa relación lo vas a cosechar pronto.",
+      "amor_soltero": "La Luna en Géminis te pone más magnético de lo normal, y alguien lo va a notar. Un mensaje bien pensado vale más que diez mensajes impulsivos. Disfruta tu soltería: también es una etapa para quererte bonito.",
+      "dinero_trabajo": "Con Marte en Virgo, tienes la energía para sacar ese pendiente que te persigue. Aprender algo nuevo, aunque sea un rato, te abre puertas a mediano plazo. Tu esfuerzo va a tener premio.",
+      "salud": "Con el Sol en Capricornio, tu energía sube y baja más de lo normal. Estírate al despertar y antes de dormir, aunque sean cinco minutos. Si algo te sigue molestando, agenda esa consulta.",
+      "consejo": "No compares tu proceso con el de nadie.",
+      "numeros": [
+        4,
+        6,
+        16,
+        32,
+        33,
+        46
+      ]
+    },
+    {
+      "signo": "Leo",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Sentarse juntos a revisar folletos de viajes para las próximas vacaciones encenderá una chispa de entusiasmo que hacía semanas no aparecía en la relación. Alinear las expectativas del futuro común requiere dejar de lado las pequeñas molestias acumuladas durante el mes y apostar por proyectos que beneficien a ambos por igual. Revisa los detalles de esa reserva pendiente y habla con tu pareja antes de que caiga la noche.",
+      "amor_soltero": "Mientras algunos buscan la aprobación constante en las redes sociales, quien aparece del pasado reavivando una charla vieja te pondrá frente a un dilema inesperado sobre viejos afectos. Esperar una señal grandiosa solo sirve para perder el tiempo en ilusiones abstractas que no llevan a ningún puerto seguro, así que mantén los pies en la tierra. Responde a ese mensaje con sinceridad y observa qué ocurre.",
+      "dinero_trabajo": "Cerrar ese ciclo pendiente en la oficina que arrastras desde la semana pasada limpiará tu mesa y tu mente de distracciones innecesarias para el cierre de año. Ordenar las prioridades del día implica decir que no a distracciones menores y enfocar toda tu destreza en el informe que el jefe espera sobre tu escritorio antes de las tres. Toma el control de tus tareas ahora mismo.",
+      "salud": "La mente funciona como un motor que se recalienta si no recibe suficiente aceite fresco y pausas programadas en medio de la carretera. Apaga todas las luces de la habitación treinta minutos antes de acostarte y evita mirar cualquier pantalla brillante.",
+      "consejo": "Ajusta tu agenda semanal con disciplina y duplicarás tu tiempo libre para disfrutarlo sin culpa.",
+      "numeros": [
+        6,
+        14,
+        15,
+        20,
+        38,
+        45
+      ]
+    },
+    {
+      "signo": "Virgo",
+      "fecha": "2026-12-23",
+      "amor_pareja": "La rutina tiene sus encantos, pero también puede volverse un muro que nadie ve. Mirar atrás y recordar por qué empezaron puede devolverles algo de la chispa perdida. Respeta sus tiempos y verás cómo vuelve a ti con más ganas.",
+      "amor_soltero": "La fase de luna llena remueve emociones viejas y te recuerda qué es lo que de verdad buscas. Tu forma de ser, sin filtros, es justo lo que atrae a la gente correcta. Disfruta tu soltería: también es una etapa para quererte bonito.",
+      "dinero_trabajo": "Un compañero o cliente difícil va a poner a prueba tu paciencia. Corrige ese error pequeño antes de que se vuelva grande. Tu esfuerzo va a tener premio.",
+      "salud": "Hoy te conviene bajarle al ritmo y no exigirte de más. Estírate al despertar y antes de dormir, aunque sean cinco minutos. Si algo te sigue molestando, agenda esa consulta.",
+      "consejo": "Si te cuesta decir que no, practica con algo pequeño.",
+      "numeros": [
+        13,
+        15,
+        18,
+        31,
+        32,
+        42
+      ]
+    },
+    {
+      "signo": "Libra",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Tu pareja trae algo en la cabeza que todavía no te ha contado. No se trata de ganar la discusión, sino de entender de dónde viene la molestia. Esta noche, deja el celular lejos y dedica un rato solo a ustedes.",
+      "amor_soltero": "Estás en un momento en el que conocerte a ti mismo pesa más que buscar a alguien. Ir con calma no es perder el tiempo, es elegir mejor. Escribe ese mensaje, pero léelo dos veces antes de enviarlo.",
+      "dinero_trabajo": "Nada cae del cielo: lo que quieres cobrar mañana se trabaja hoy. Piensa dos veces antes de esa compra que se siente urgente. Tu esfuerzo va a tener premio.",
+      "salud": "Hoy te conviene bajarle al ritmo y no exigirte de más. Busca un rato de sol o de aire fresco, aunque sea en la ventana. Tu cuerpo es tu casa: cuídalo como tal.",
+      "consejo": "Rodéate de gente que te haga reír.",
+      "numeros": [
+        9,
+        10,
+        13,
+        20,
+        45,
+        48
+      ]
+    },
+    {
+      "signo": "Escorpio",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Un gesto pequeño, casi sin importancia, va a decir más que cualquier discurso. Las parejas también se construyen equivocándose y volviendo a intentarlo. Esta noche, deja el celular lejos y dedica un rato solo a ustedes.",
+      "amor_soltero": "Te llega una invitación que tu flojera querrá rechazar. Si te gusta, dilo; quedarte con la duda pesa más que un no. Hoy cierra una puerta para que pueda abrirse otra.",
+      "dinero_trabajo": "Un compañero o cliente difícil va a poner a prueba tu paciencia. Escucha antes de contestar; la solución puede venir de quien menos esperas. Cierra el día con una lista de lo que sí lograste.",
+      "salud": "Llevas tiempo posponiendo algo que tu salud agradecería. Bájale a la cafeína y al azúcar por la tarde. Si algo te sigue molestando, agenda esa consulta.",
+      "consejo": "Lo que hoy te da miedo, mañana te puede dar orgullo.",
+      "numeros": [
+        5,
+        28,
+        29,
+        38,
+        44,
+        46
+      ]
+    },
+    {
+      "signo": "Sagitario",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Tu pareja trae algo en la cabeza que todavía no te ha contado. Lo que para ti es un detalle menor, para la otra persona puede ser una herida abierta. Respeta sus tiempos y verás cómo vuelve a ti con más ganas.",
+      "amor_soltero": "Una amistad de años empieza a sentirse distinta, y no sabes bien qué hacer con eso. Las coincidencias existen, pero hay que moverse para que se conviertan en algo. Hoy cierra una puerta para que pueda abrirse otra.",
+      "dinero_trabajo": "Es buen día para ordenar tu agenda antes de que ella te ordene a ti. Piensa dos veces antes de esa compra que se siente urgente. No firmes nada con prisa.",
+      "salud": "Llevas tiempo posponiendo algo que tu salud agradecería. Una caminata corta, sin el celular, te va a acomodar las ideas. Tu cuerpo es tu casa: cuídalo como tal.",
+      "consejo": "Deja un lugar mejor de como lo encontraste.",
+      "numeros": [
+        9,
+        19,
+        23,
+        27,
+        30,
+        36
+      ]
+    },
+    {
+      "signo": "Capricornio",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Hoy notarás que tu pareja necesita más espacio del que suele pedir. Lo que para ti es un detalle menor, para la otra persona puede ser una herida abierta. Respeta sus tiempos y verás cómo vuelve a ti con más ganas.",
+      "amor_soltero": "La fase de luna llena remueve emociones viejas y te recuerda qué es lo que de verdad buscas. Un mensaje bien pensado vale más que diez mensajes impulsivos. Hoy cierra una puerta para que pueda abrirse otra.",
+      "dinero_trabajo": "Un compañero o cliente difícil va a poner a prueba tu paciencia. Piensa dos veces antes de esa compra que se siente urgente. No firmes nada con prisa.",
+      "salud": "Las pantallas te están cobrando factura en la vista y en el descanso. Date permiso de no hacer nada un rato, sin culpa. Tu cuerpo es tu casa: cuídalo como tal.",
+      "consejo": "Sé paciente contigo como lo eres con los demás.",
+      "numeros": [
+        8,
+        19,
+        24,
+        27,
+        34,
+        48
+      ]
+    },
+    {
+      "signo": "Acuario",
+      "fecha": "2026-12-23",
+      "amor_pareja": "Con la Luna en Géminis, lo que callaste estos días pide salir, aunque sea despacio. Un poco de humor a tiempo desarma tensiones que parecían enormes. Da el primer paso, aunque te cueste el orgullo.",
+      "amor_soltero": "La fase de luna llena remueve emociones viejas y te recuerda qué es lo que de verdad buscas. Las señales están ahí; solo falta que dejes de fingir que no las ves. Mantén los ojos abiertos: alguien te está mirando más de lo que crees.",
+      "dinero_trabajo": "Hoy alguien va a reconocer un esfuerzo que creías que nadie notaba. Pide lo que vale tu trabajo, sin disculparte por ello. Lo que hoy parece lento, mañana se nota.",
+      "salud": "Mente y cuerpo no van por separado: lo que piensas se te nota en la espalda y en el sueño. Bájale a la cafeína y al azúcar por la tarde. Escúchate antes de que te tengas que detener a la fuerza.",
+      "consejo": "Duerme sobre las decisiones grandes antes de tomarlas.",
+      "numeros": [
+        8,
+        11,
+        14,
+        25,
+        26,
+        28
+      ]
+    },
+    {
+      "signo": "Piscis",
+      "fecha": "2026-12-23",
+      "amor_pareja": "La fase de luna llena te invita a revisar qué cosas sostienes por costumbre y cuáles por amor. Un poco de humor a tiempo desarma tensiones que parecían enormes. Lo que siembres hoy en esa relación lo vas a cosechar pronto.",
+      "amor_soltero": "Alguien que creías olvidado vuelve a aparecer en tus pensamientos o en tus mensajes. Las coincidencias existen, pero hay que moverse para que se conviertan en algo. Disfruta tu soltería: también es una etapa para quererte bonito.",
+      "dinero_trabajo": "Revisa tus gastos hormiga: ahí se te está escapando más de lo que crees. Arremángate y termina lo que dejaste a medias. Tu esfuerzo va a tener premio.",
+      "salud": "Las pantallas te están cobrando factura en la vista y en el descanso. Date permiso de no hacer nada un rato, sin culpa. Lo poquito, hecho diario, es lo que más se nota.",
+      "consejo": "Di lo que sientes sin esperar a que adivinen.",
+      "numeros": [
+        1,
+        4,
+        22,
+        23,
+        26,
+        36
+      ]
+    }
+  ]
+}
