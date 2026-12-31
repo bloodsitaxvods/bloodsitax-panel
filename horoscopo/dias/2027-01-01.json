@@ -1,0 +1,227 @@
+{
+  "fecha": "2027-01-01",
+  "generado": "2026-12-31T09:17:12.817Z",
+  "fuente": "gemini",
+  "cielo": {
+    "posiciones": {
+      "Sol": "Capricornio",
+      "Luna": "Escorpio",
+      "Mercurio": "Capricornio",
+      "Venus": "Escorpio",
+      "Marte": "Virgo",
+      "Júpiter": "Leo",
+      "Saturno": "Aries"
+    },
+    "retrogrados": [
+      "Júpiter"
+    ],
+    "fase": "cuarto menguante",
+    "luna_cambia": "la Luna pasa de Libra a Escorpio"
+  },
+  "horoscopos": [
+    {
+      "signo": "Aries",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Reclamar viejos errores durante el desayuno solo desgasta el presente, mientras que perdonar abre la puerta a proyectos compartidos más sólidos. Querer tener siempre la última palabra levanta muros invisibles en la convivencia. Si decides escuchar a tu pareja frente a esa taza de café con verdadera curiosidad, notarás cómo la tensión se disipa enseguida. Recordar agravios no soluciona nada; construir complicidad desde la honestidad sana cualquier herida.",
+      "amor_soltero": "Una notificación inesperada en tu aplicación de citas interrumpirá tu tarde de compras con una propuesta curiosa. Podrías caer en la trampa de responder con prisas o descartar el perfil de inmediato por puro aburrimiento. Date la oportunidad de revisar esa conversación con calma antes de cenar. Envía una pregunta original para probar si existe afinidad real.",
+      "dinero_trabajo": "Tu supervisor convocará una reunión rápida para revisar los números del mes antes del mediodía. Será el momento perfecto para presentar la lista de tareas adicionales que asumiste sin compensación económica. Expón tus argumentos con firmeza y solicita ese ajuste salarial sin titubear.",
+      "salud": "Encerrarte frente al brillo del monitor agota tu vitalidad, pero regalarte veinte minutos de caminata al aire libre renueva tus fuerzas por completo. El sedentarismo de estos días resiente tus articulaciones. Sal al parque más cercano durante la pausa del almuerzo. El movimiento constante disipa el letargo mejor que cualquier infusión estimulante.",
+      "consejo": "Lava tus manos con agua bien fría mientras respiras despacio tres veces para soltar tensiones ajenas.",
+      "numeros": [
+        2,
+        14,
+        25,
+        33,
+        34,
+        36
+      ]
+    },
+    {
+      "signo": "Tauro",
+      "fecha": "2027-01-01",
+      "amor_pareja": "¿Te incomoda hablar de presupuestos compartidos cuando toca pagar la cuenta del supermercado? Evitar ese diálogo por vergüenza solo acumula pequeños resentimientos en la convivencia diaria. Siéntate hoy mismo con tu pareja a revisar boletas y dividir compromisos de manera equitativa. La transparencia económica fortalece la confianza mutua y evita que surjan reclamos innecesarios cuando planifiquen sus próximas vacaciones juntos.",
+      "amor_soltero": "Seguir esperando la respuesta a ese mensaje nocturno solo frena tus posibilidades de conocer a alguien disponible. Si esa persona no demuestra interés genuino, desgastarte buscando explicaciones te dejará sin energía. Apaga las notificaciones de sus redes y sal a tomar un café con amistades sinceras. Quien de verdad quiere estar en tu vida busca la forma.",
+      "dinero_trabajo": "Ignorar esa notificación bancaria te genera una angustia silenciosa, mientras que resolver el trámite te devuelve la calma en diez minutos. Poner en orden ese contrato pendiente despejará tu panorama financiero inmediato. Dedicar tiempo a la burocracia hoy evitará pérdidas mayores mañana.",
+      "salud": "Esa costumbre de callarte cuando algo te duele por no preocupar a tu familia te está pasando la cuenta a nivel emocional. Acumular malestares sin pedir una cita preventiva solo agranda la incertidumbre. Llama hoy mismo al consultorio para agendar esa revisión postergada y desahoga tus preocupaciones hablando con alguien de confianza.",
+      "consejo": "Conviene dar prioridad a lo urgente que depende de ti y descartar la prisa que los demás intentan contagiarte.",
+      "numeros": [
+        15,
+        19,
+        21,
+        31,
+        46,
+        47
+      ]
+    },
+    {
+      "signo": "Géminis",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Interpretar el tono cortante de un mensaje de texto suele crear tormentas donde solo había una jornada pesada. Antes de responder con ironías desde el chat del trabajo, guarda el teléfono y espera a encontrarse por la tarde. Hablar cara a cara mientras preparan la cena disolverá cualquier duda sin desgastar el vínculo. La cercanía física siempre aclara lo que la pantalla confunde.",
+      "amor_soltero": "Tienes un ingenio despierto que atrae miradas en cualquier conversación casual de pasillo. Hoy coincidirás dos veces seguidas con alguien nuevo en la cafetería del barrio mientras pides tu almuerzo. No te limites a sonreír con timidez ante esa casualidad extraña. Da un paso más y atrévete a iniciar una charla espontánea.",
+      "dinero_trabajo": "Posees una visión envidiable para identificar nichos rentables donde otros solo ven tareas rutinarias. Esa propuesta que grabaste en una nota de voz tiene potencial comercial genuino. Dale estructura clara en un esquema conciso y preséntala sin demoras a tus posibles clientes antes de que termine la jornada.",
+      "salud": "Tu disposición a colaborar con todos en casa demuestra una empatía enorme hacia los tuyos. Sin embargo, cargar tensiones ajenas ya está encorvando tus hombros y tensando tu espalda. Regálate cinco minutos para enderezar tu postura y soltar exigencias que no te pertenecen compartiendo las tareas pendientes con tu familia.",
+      "consejo": "Guarda silencio durante los debates vacíos y ganarás la claridad mental necesaria para tus propios planes.",
+      "numeros": [
+        2,
+        18,
+        31,
+        34,
+        38,
+        49
+      ]
+    },
+    {
+      "signo": "Cáncer",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Brindas una ternura protectora que transforma cualquier rincón de la casa en un espacio seguro para dos. Aprovecha ese clima de complicidad durante la sobremesa para dar un paso hacia adelante con tus proyectos compartidos. Sugiere buscar boletos para una escapada de fin de semana o fijar una meta de ahorro común. Soñar despiertos y coordinar fechas le dará un impulso fresco a la relación.",
+      "amor_soltero": "Medir a las personas nuevas con la vara de recuerdos idealizados bloquea tu presente, mientras que aceptar a cada quien como es renueva tus ilusiones. Notarás esa tentación mientras conversas con una nueva amistad en el autobús. Mira el presente sin filtros del pasado. Quien busca copias idénticas se pierde historias auténticas.",
+      "dinero_trabajo": "Asumir la totalidad de ese informe para evitar discusiones terminará agotando tu jornada laboral sin necesidad. Delegar partes del archivo compartido con tus colegas aliviará la carga y mejorará el resultado. Confía en la ayuda disponible en tu oficina y reparte responsabilidades antes de que la entrega se vuelva caótica.",
+      "salud": "¿Sueles saltarte el almuerzo por atender llamadas urgentes de trabajo en tu escritorio? Esa costumbre desordena tu metabolismo y provoca bajones de ánimo a media tarde. Ajusta una alarma fija a las dos para alejarte de los pendientes y comer un plato caliente con tranquilidad. Cuidar tus horarios es la base de tu bienestar.",
+      "consejo": "Quien protege el propio ritmo del día construye una fortaleza que ninguna prisa ajena puede derribar.",
+      "numeros": [
+        6,
+        9,
+        26,
+        30,
+        45,
+        48
+      ]
+    },
+    {
+      "signo": "Leo",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Vienes arrastrando esa manía de posponer los ratos a solas con el pretexto del cansancio de la jornada. Tu pareja nota el distanciamiento cuando el sillón se vuelve solo un lugar de paso silencioso. Apaga la televisión al llegar, cocina algo muy simple con lo que haya en la alacena y siéntense a cenar sin relojes ni celulares cerca. Compartir ese espacio modesto devolverá la ternura al hogar.",
+      "amor_soltero": "¿Cuántas veces deslizas perfiles en el teléfono esperando una chispa mágica inmediata? Las aplicaciones virtuales aceleran el contacto pero congelan la paciencia si buscas calidez de verdad. Dale tiempo a quien apenas te responde con amabilidad y no descartes una charla sincera tras el primer silencio. Espera con serenidad antes de borrar la cuenta: las mejores historias se cocinan a fuego lento.",
+      "dinero_trabajo": "Cualquier proyecto exitoso nace primero como una ocurrencia doméstica que alguien se atrevió a monetizar con disciplina. Revisa tus apuntes personales y busca esa solución práctica que inventaste hace poco para optimizar tiempos. Empieza hoy a cotizar los materiales necesarios o diseña un esquema básico de servicios para ofrecerlo a tus conocidos más cercanos.",
+      "salud": "Tus pupilas absorben la luz azul como esponjas resecas frente al brillo incesante del celular y la computadora. Esa sobrecarga sensorial te nubla la serenidad y te desconecta de tu propio centro emocional. Cierra los ojos durante diez minutos continuos en una habitación oscura y permite que tu respiración profunda calme cualquier resto de agobio acumulado.",
+      "consejo": "Respira hondo durante tres minutos exactos cada vez que sientas el impulso de apresurar las respuestas de los demás.",
+      "numeros": [
+        2,
+        13,
+        22,
+        35,
+        44,
+        48
+      ]
+    },
+    {
+      "signo": "Virgo",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Dos plantas que comparten la misma maceta exigen su propia porción de tierra para que las raíces no terminen asfixiándose entre sí. En esa sobremesa tras el café de la tarde, notarás que cada quien necesita atender sus propios silencios sin rendir cuentas minuciosas. Apaga la urgencia de monopolizar cada minuto de la conversación. Permite que tu pareja disfrute su propio pasatiempo en otra habitación.",
+      "amor_soltero": "Nadie logra construir un presente genuino mientras examine los gestos ajenos con un molde fabricado en el pasado. Durante una charla casual por mensaje con alguien que conociste hace poco, surgirá una broma inesperada que te recordará a viejos tiempos. Frena de inmediato el impulso de medir esa coincidencia. Dale una oportunidad limpia a esa persona sin someterla a juicios añejos.",
+      "dinero_trabajo": "¿Cuánto tiempo más vas a ignorar esa renovación de contrato o póliza acumulando polvo en tu bandeja de entrada? Imprime el formulario ahora mismo o rellena los campos digitales antes de terminar tu jornada. Si pospones esa firma, pagarás recargos innecesarios la próxima semana. Resuelve ese trámite de inmediato y despeja tu mente.",
+      "salud": "El estancamiento mental encuentra su mejor remedio cuando el cuerpo rompe la rigidez de las mismas cuatro paredes. En lugar de rumiar tensiones en silencio, invita a una amistad de confianza a dar una caminata corta por el parque del barrio. Compartir una charla liviana al aire libre oxigenará tus pensamientos. Camina media hora para recuperar el entusiasmo personal.",
+      "consejo": "Evita postergar la firma de documentos pendientes, porque un trámite descuidado terminará cobrándote el doble de esfuerzo y tranquilidad más adelante.",
+      "numeros": [
+        6,
+        15,
+        23,
+        35,
+        40,
+        47
+      ]
+    },
+    {
+      "signo": "Libra",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Esta noche surgirá una plática importante en la cocina sobre ciertos planes domésticos que requieren tu atención más sincera. Tu pareja comenzará a relatarte un conflicto personal que le inquieta profundamente desde hace días. Guarda silencio absoluto mientras te hable, evita darle soluciones apresuradas antes de que termine y abrázale con calma cuando las palabras se agoten para demostrarle tu presencia.",
+      "amor_soltero": "Vienes arrastrando una ansiedad constante por conseguir compañía inmediata a través de la pantalla táctil de tu teléfono. Esa urgencia te orilla a enviar mensajes apresurados que ahuyentan a quien apenas te está descubriendo. Guarda el dispositivo dentro de un cajón durante la tarde y dedícate a pasear por tu barrio; la paciencia te devolverá la serenidad que necesitas proyectar.",
+      "dinero_trabajo": "Vienes arrastrando un descuido evidente en las cifras de esa factura reciente que todavía no entregas a administración. Revisa el documento casilla por casilla antes del almuerzo para subsanar los números equivocados antes de que tu supervisor lo note. Enmendar el detalle a tiempo demostrará tu profesionalismo impecable y evitará retrasos incómodos en los desembolsos de la semana entrante.",
+      "salud": "Saltarte la cena o alimentarte solo con bocadillos veloces frente al escritorio terminará afectando tu descanso nocturno sin remedio. Tu digestión necesita horarios fijos para mantener la vitalidad que tu cuerpo merece. Siéntate a la mesa con un plato tibio y nutritivo antes de que anochezca, masticando despacio para regalarle estabilidad a tu organismo.",
+      "consejo": "No compres artículos innecesarios por complacer invitaciones repentinas porque arriesgarás el presupuesto que tanto esfuerzo te costó consolidar este mes.",
+      "numeros": [
+        3,
+        4,
+        14,
+        23,
+        27,
+        34
+      ]
+    },
+    {
+      "signo": "Escorpio",
+      "fecha": "2027-01-01",
+      "amor_pareja": "El afecto cotidiano se fortalece cuando volvemos la mirada hacia el rincón exacto donde comenzó la complicidad entre dos personas. Los compromisos diarios apagan a veces la chispa inicial si nos olvidamos de recordar las risas que encendieron la chispa. Busca en tu teléfono aquella fotografía de su primer viaje juntos, muéstrasela a tu pareja durante la merienda y revivan la ternura compartida.",
+      "amor_soltero": "Una coincidencia fortuita funciona como una chispa sobre leña seca cuando encuentras a un conocido en una cafetería céntrica. La conversación espontánea sobre libros o anécdotas compartidas se prolongará hasta tocar temas profundos que te desarmarán la coraza habitual. Permite que el diálogo fluya sin imponer reservas misteriosas y acepta la invitación para continuar charlando.",
+      "dinero_trabajo": "Un cobro atrasado actúa como un ancla oxidada que retiene el avance natural de cualquier economía ordenada. Si dejas pasar más días sin reclamar lo que te corresponde por derecho, la deuda terminará evaporándose en silencios ajenos. Llama hoy mismo a esa persona que te adeuda dinero, exige una fecha de pago puntual y no aceptes más justificaciones evasivas.",
+      "salud": "Un cansancio persistente en los párpados se manifestará hacia el final de la tarde por mirar fijamente la pantalla del computador. Esa molestia te indicará que tu visión necesita descanso absoluto antes de que aparezca dolor de cabeza. Desconéctate de las redes sociales al terminar la jornada, lava tu rostro con agua fría y disfruta del atardecer.",
+      "consejo": "Camina diez pasos en línea recta con la espalda erguida cada mañana para recordarle a tu cuerpo la fortaleza de tu presencia.",
+      "numeros": [
+        1,
+        4,
+        7,
+        16,
+        36,
+        47
+      ]
+    },
+    {
+      "signo": "Sagitario",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Toda historia larga necesita regresar de vez en cuando a su origen para recordar el motivo por el cual valió la pena empezar. Prepara esta noche una cena modesta y saca a colación aquella primera cita torpe o ese viaje improvisado que hicieron juntos. Mirar el punto de partida renueva la complicidad mutua y suaviza cualquier aspereza reciente. Tu pareja valorará mucho esa pausa íntima.",
+      "amor_soltero": "Arrastras la costumbre de revisar el teléfono cada cinco minutos esperando esa respuesta que no aparece en la pantalla. Deja de actualizar las notificaciones mientras paseas a tu mascota por el parque de tu barrio. Si esa persona tarda horas en contestar, sal al mundo real y dedícate a lo tuyo. Quien de verdad quiere hablarte encuentra el momento sin rodeos.",
+      "dinero_trabajo": "Cargas con el hábito de resolver cada pendiente en absoluta soledad para no perder tiempo dando explicaciones ajenas. Hoy necesitas compartir la carga de esa presentación con tus colegas de oficina. Pídeles apoyo con la recolección de datos y delega tareas sin dudarlo. Repartir el esfuerzo te permitirá entregar resultados impecables sin terminar con la mente agotada.",
+      "salud": "¿Cuándo fue la última vez que una carcajada limpia te aflojó la mandíbula y el pecho? Busca hoy un video divertido, llama a esa amistad que siempre cuenta ocurrencias absurdas o comparte un chiste durante el almuerzo. Reírte a carcajadas relaja la musculatura dorsal, mejora tu respiración profunda y disipa de inmediato las tensiones que acumulas al caminar.",
+      "consejo": "La risa compartida disuelve las cargas cotidianas con mayor eficacia que mil explicaciones solemnes.",
+      "numeros": [
+        2,
+        5,
+        12,
+        17,
+        23,
+        38
+      ]
+    },
+    {
+      "signo": "Capricornio",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Leer intenciones ocultas en un mensaje breve suele levantar muros donde solo existía prisa laboral, mientras que escuchar la voz directamente disuelve las sospechas al instante. Antes de molestarte por unas palabras secas en la pantalla, llama por teléfono a tu pareja al terminar tu turno y aclaren las cosas con calma. Una conversación sincera de dos minutos desarma cualquier suposición amarga.",
+      "amor_soltero": "Las conexiones más transformadoras casi nunca coinciden con la lista rígida de virtudes que solemos redactar mentalmente. Date la oportunidad de conversar con alguien que viste de forma distinta a tus gustos o que escucha otra música. Acéptale una invitación a tomar café en esa esquina concurrida. Salir de tu zona conocida te enseñará facetas tuyas que ignorabas por completo.",
+      "dinero_trabajo": "Aceptar pagos por debajo de tus tarifas habituales por temor a perder un cliente desgasta tu reputación profesional. Prepara una propuesta con números firmes y justos antes de enviar ese presupuesto pendiente. Si valoras tu tiempo con argumentos claros y educados, la contraparte aprenderá a respetarte. No temas fijar el límite económico que respalde tu esfuerzo cotidiano.",
+      "salud": "Mantienes un compromiso impecable con tus metas personales y demuestras una gran templanza frente a los contratiempos diarios. Ahora regálate un minuto extra de atención apenas despiertes por la mañana. Estira los brazos hacia el techo, afloja los hombros y agradece a tu cuerpo la fortaleza con la que te sostiene. Tratarte con paciencia eleva tu amor propio.",
+      "consejo": "Antes de cruzar la puerta de tu casa al volver, respira tres veces despacio para dejar afuera los pendientes ajenos.",
+      "numeros": [
+        4,
+        12,
+        25,
+        26,
+        27,
+        33
+      ]
+    },
+    {
+      "signo": "Acuario",
+      "fecha": "2027-01-01",
+      "amor_pareja": "El contacto físico es como un refugio de madera tibia que protege a dos personas de la ventisca exterior cuando el mundo se vuelve demasiado ruidoso. Deja a un lado las discusiones teóricas sobre el futuro y dale un abrazo largo y silencioso a tu pareja antes de que termine el día. Acaricia su mano durante la caminata nocturna y permite que la ternura hable por sí sola.",
+      "amor_soltero": "Insistir en revivir una historia concluida solo resucita dudas marchitas, mientras que mirar hacia adelante despeja el sendero para afectos genuinos. Si un mensaje de tu ex interrumpe tu tranquilidad a media tarde, no caigas en la trampa de responder con nostalgia. Reconoce lo aprendido en esa etapa, pero mantén la puerta cerrada. Quien mira hacia atrás termina tropezando con el presente.",
+      "dinero_trabajo": "Sobresales por resolver problemas técnicos complejos con métodos originales que nadie más se atreve a probar en la oficina. Da un paso más y atrévete a liderar esa reunión técnica frente a la directiva. Expón tu plan de trabajo con seguridad y apóyate en los años que llevas puliendo tu oficio sin buscar la aprobación constante.",
+      "salud": "El bienestar interior florece cuando permites que el cuerpo descargue el exceso de pensamientos mediante movimientos sencillos. Sal a dar una vuelta a paso ligero por tu vecindario o cambia de ruta al trabajo para activar la circulación de tus piernas. Despegarte de la silla durante quince minutos libera una pesadez invisible y te devuelve la serenidad que necesitas hoy.",
+      "consejo": "Baja del transporte dos paradas antes de tu destino habitual y ganarás claridad mental para el resto de la jornada.",
+      "numeros": [
+        7,
+        8,
+        17,
+        23,
+        28,
+        29
+      ]
+    },
+    {
+      "signo": "Piscis",
+      "fecha": "2027-01-01",
+      "amor_pareja": "Vienes posponiendo ese espacio individual que tanta falta te hace por no crear distancia con tu pareja durante el fin de semana. Tómate hoy un par de horas a solas para leer en una banca de la plaza o escuchar tu música favorita sin compañía. Explicar con ternura que necesitas silencio personal no daña la relación; fortalece el vínculo mutuo y renueva el afecto.",
+      "amor_soltero": "¿Crees que tropezar dos veces con la misma persona en la fila de la panadería es solo una casualidad del azar? Saluda con amabilidad genuina y rompe el hielo haciendo un comentario ligero sobre la espera. A veces un cruce inesperado abre una conversación maravillosa que rompe la monotonía. Actúa con naturalidad y atrévete a entablar ese primer diálogo.",
+      "dinero_trabajo": "Esa idea independiente que venías bosquejando en cuadernos empezará a ganar estructura firme tras recibir comentarios positivos de un colega respetado. Dedica la tarde a redactar los pasos iniciales para lanzar formalmente el servicio o producto. Organiza los costos básicos, busca colaboradores afines y comienza a promover tu iniciativa con pasos firmes antes del anochecer.",
+      "salud": "El aire seco y las horas frente a la calefacción o ventilación resecarán la piel de tu rostro y de tus manos durante la jornada. Aplícate una crema hidratante generosa después de lavarte la cara y bebe un vaso grande de agua fresca antes de almorzar. Cuidar la textura de tu piel con gestos simples te devolverá frescura y vitalidad.",
+      "consejo": "Conviene invertir la energía en construir tu propio proyecto antes que desgastarla criticando los aciertos ajenos.",
+      "numeros": [
+        14,
+        21,
+        24,
+        36,
+        38,
+        45
+      ]
+    }
+  ]
+}
