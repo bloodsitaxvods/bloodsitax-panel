@@ -1,0 +1,227 @@
+{
+  "fecha": "2027-01-02",
+  "generado": "2027-01-01T09:44:50.500Z",
+  "fuente": "mixto",
+  "cielo": {
+    "posiciones": {
+      "Sol": "Capricornio",
+      "Luna": "Escorpio",
+      "Mercurio": "Capricornio",
+      "Venus": "Escorpio",
+      "Marte": "Virgo",
+      "Júpiter": "Leo",
+      "Saturno": "Aries"
+    },
+    "retrogrados": [
+      "Júpiter"
+    ],
+    "fase": "luna menguante",
+    "luna_cambia": ""
+  },
+  "horoscopos": [
+    {
+      "signo": "Aries",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Las cuentas compartidas pueden volverse una fuente de fricción si cada quien oculta sus gastos reales. Hoy discutan los números de esa tarjeta de crédito y lleguen a un acuerdo justo. Pagar la mitad exacta no siempre es equitativo cuando los ingresos son distintos, así que valoren el esfuerzo mutuo por encima de las cifras frías. La generosidad verdadera sostiene el vínculo en tiempos complejos.",
+      "amor_soltero": "Guardar rencor por una decepción pasada te impide mirar a quien realmente merece tu atención. Hoy vas a cruzarte con alguien que te demostrará interés genuino en una cafetería, pero debes decidir si te abres o te proteges. Soltar el equipaje viejo cuesta trabajo, pero libera el espacio que necesitas para iniciar una etapa distinta en tu vida afectiva.",
+      "dinero_trabajo": "Los gastos hormiga vacían tu cuenta bancaria sin que lo notes hasta fin de mes. Revisa cada uno de los cargos pequeños en tu aplicación de pagos y elimina hoy mismo tres suscripciones que ya no usas. Controlar los detalles diminutos de tu economía te devolverá la tranquilidad que tanto buscas para planear el futuro.",
+      "salud": "Sientes acaso pesadez en el estómago después de cenar tarde y con prisa. Evita los alimentos grasosos durante la noche y procura masticar cada bocado al menos veinte veces seguidas antes de tragar. Tu bienestar digestivo depende directamente de la pausa que le regales a tu cuerpo antes de ir a dormir.",
+      "consejo": "Prefiere la verdad incómoda de un instante antes que la falsa paz sostenida con silencios prolongados.",
+      "numeros": [
+        2,
+        8,
+        10,
+        24,
+        37,
+        48
+      ]
+    },
+    {
+      "signo": "Tauro",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Arrastras una discusión pendiente sobre la familia política que te quita el sueño desde el fin de semana. Hoy busca un momento de absoluta calma para decirle a tu pareja lo que te incomoda sin levantar la voz. Poner límites claros a los comentarios externos fortalecerá la confianza dentro de la casa.",
+      "amor_soltero": "Una mirada prolongada en el transporte público puede encender una chispa que no esperabas sentir hoy. Mantén la calma y no te precipites a sacar conclusiones definitivas sobre alguien que apenas conoces. Esperar a ver cómo actúa en situaciones cotidianas te ahorrará sorpresas desagradables más adelante.",
+      "dinero_trabajo": "La incertidumbre financiera te paraliza, pero los pagos pendientes se resuelven con llamadas y no con lamentos. Revisa tu bandeja de correo y envía ese comprobante que te solicitan antes de mediodía. Actuar con rapidez transforma un problema agobiante en un trámite superado.",
+      "salud": "La mente funciona como un motor viejo que acelera en vacío sin lograr avanzar nada. Sal a caminar quince minutos sin teléfono celular y deja que los pasos limpien el ruido mental. Regálate ese espacio de silencio absoluto para recuperar la perspectiva frente a lo que te rodea.",
+      "consejo": "Protege tu tiempo libre como el recurso más valioso que posees frente a las exigencias ajenas.",
+      "numeros": [
+        1,
+        31,
+        38,
+        39,
+        45,
+        49
+      ]
+    },
+    {
+      "signo": "Géminis",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Tienes una gran facilidad para escuchar a los demás, pero a veces olvidas regalarle esa misma atención a tu pareja. Hoy propón apagar los teléfonos durante la cena y conversar sobre los planes que ambos tienen pendientes. Cuidar el vínculo diario requiere apagar las distracciones digitales y mirar a los ojos sin prisa.",
+      "amor_soltero": "Por qué ignoras a esa persona que te observa con admiración sincera en tu entorno de estudio o trabajo. Hoy podrías recibir un mensaje suyo comentando un detalle que creías que nadie había notado. Anímate a responder con una pregunta abierta para descubrir si hay afinidad real.",
+      "dinero_trabajo": "Notaste un error en la última factura emitida y temes que eso arruine tu reputación profesional. Corrige el cálculo de inmediato y envía una aclaración clara antes de que el cliente lo descubra por su cuenta. Asumir la equivocación a tiempo demuestra la madurez que tus superiores valoran tanto.",
+      "salud": "Vienes arrastrando una rigidez en el cuello por pasar tantas horas frente a la computadora sin moverte. Levántate de la silla cada hora y realiza estiramientos suaves con los brazos hacia arriba durante sesenta segundos. Cuidar tu postura corporal hoy evitará dolores crónicos que limiten tu movilidad mañana.",
+      "consejo": "Revisa tres veces cada instrucción antes de actuar para evitar corregir después lo que pudiste hacer bien.",
+      "numeros": [
+        15,
+        27,
+        34,
+        37,
+        39,
+        43
+      ]
+    },
+    {
+      "signo": "Cáncer",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Una diferencia de opiniones sobre cómo gastar los ahorros encenderá una discusión que requiere madurez inmediata antes de que se convierta en un problema mayor. Reconocer que te equivocaste al alzar la voz evitará que la noche termine en un silencio frío e insoportable. Al aceptar la disculpa de tu pareja con sinceridad, la calidez regresará al hogar con más fuerza que antes.",
+      "amor_soltero": "Una coincidencia tan extraña como toparte con alguien de la infancia en la fila de la farmacia te devolverá imágenes que creías olvidadas en el desván de la memoria. Esa aparición repentina removerá viejos afectos que merecen ser analizados con frialdad antes de dar un paso en falso. Espera una señal más clara antes de responder a ese mensaje inesperado que llegó al teléfono.",
+      "dinero_trabajo": "Vienes arrastrando un retraso en la presentación de ese informe fiscal que te quita el sueño cada vez que miras el calendario de la oficina. Organiza los recibos en una carpeta física y salda ese trámite pendiente antes de mediodía sin buscar más pretextos. Deja de posponer la firma de ese contrato y asume tu responsabilidad profesional con decisión.",
+      "salud": "El llanto reprimido que sientes en la garganta desde la semana pasada pide salir mediante una charla honesta con alguien que sepa escuchar sin juzgar. Guardar tanto peso emocional solo endurece tus hombros y te roba la paz que tanto buscas al final del día. Prioriza tu bienestar íntimo permitiéndote un momento de vulnerabilidad genuina frente a quien te ama.",
+      "consejo": "Perdonar un error ajeno libera tus propias manos de cadenas invisibles que frenan tu avance.",
+      "numeros": [
+        5,
+        14,
+        22,
+        35,
+        39,
+        49
+      ]
+    },
+    {
+      "signo": "Leo",
+      "fecha": "2027-01-02",
+      "amor_pareja": "La tendencia a querer tener siempre la última palabra en las decisiones del hogar termina por cansar a quienes te rodean con tanto afán de control. Cede el mando en la elección del menú para la cena y observa cómo la tensión acumulada se disuelve de inmediato. Bajar las defensas fortalece el vínculo afectivo mucho más que cualquier discusión ganada a fuerza de orgullo.",
+      "amor_soltero": "Vienes arrastrando la manía de comparar a cada persona nueva con un recuerdo idealizado que ya no existe en la realidad cotidiana. Suelta esa expectativa tan rígida y permite que alguien desconocido te sorprenda con sus defectos y virtudes reales. Observa con atención los gestos sencillos de esa amistad cercana que hoy te demostrará un interés mucho más profundo de lo habitual.",
+      "dinero_trabajo": "La agenda profesional se asemeja a una torre de naipes a punto de derrumbarse por aceptar tareas ajenas que no te corresponden. Pon un límite tajante al exceso de encargos que caen sobre tu mesa y exige una remuneración justa por tu esfuerzo extra. Ordena tus prioridades con rigor y rechaza cualquier propuesta que reduzca tu tiempo de descanso.",
+      "salud": "Posees una vitalidad envidiable cuando te propones cuidar tu cuerpo, pero descuidas las horas de sueño por atender distracciones nocturnas inútiles. Apaga las pantallas una hora antes de acostarte y asegúrate de ventilar la habitación para conseguir un descanso profundo. Regálate una caminata matutina a paso firme para despertar los músculos antes de iniciar las labores.",
+      "consejo": "Abre las ventanas al despertar para renovar el aire y dejar ir las preocupaciones del ayer.",
+      "numeros": [
+        4,
+        10,
+        16,
+        27,
+        34,
+        44
+      ]
+    },
+    {
+      "signo": "Virgo",
+      "fecha": "2027-01-02",
+      "amor_pareja": "¿Hacia dónde caminan los planes que hicieron al inicio del año cuando cada uno parece mirar hacia rumbos completamente diferentes? Conviene sentarse a trazar una ruta común que incluya metas económicas compartidas y momentos de ocio sin culpa. Alinear los deseos mediante un diálogo sincero devolverá la ilusión de construir un futuro sólido de la mano.",
+      "amor_soltero": "Tienes una capacidad innata para detectar las necesidades ajenas, pero hoy recibirás una invitación sorpresiva para asistir a un taller creativo que te sacará de la rutina. Acepta esa propuesta sin poner pretextos logísticos ni buscar excusas para quedarte en casa refugiada en la soledad. Sal al encuentro de caras nuevas porque entre ellas se esconde una charla estimulante.",
+      "dinero_trabajo": "Una propuesta comercial llegará desde otra ciudad con condiciones tentadoras, pero exige revisar cada letra pequeña antes de dar una respuesta definitiva. No te dejes deslumbrar por promesas de ganancias rápidas que ocultan una pésima organización interna en ese nuevo socio potencial. Consulta los números con la cabeza fría y rechaza cualquier trato que ponga en riesgo tu estabilidad económica.",
+      "salud": "La rutina exige atención constante, pero olvidar estirar los músculos al despertar pasa factura en forma de rigidez matutina insoportable. Dedica cinco minutos exactos a realizar movimientos circulares con el cuello y la cintura antes de tocar el suelo con los pies. Cuidar la postura al sentarse frente al monitor evitará dolores punzantes al caer la tarde.",
+      "consejo": "Bebe un vaso de agua fresca despacio sintiendo cada sorbo antes de comenzar cualquier actividad.",
+      "numeros": [
+        5,
+        7,
+        8,
+        43,
+        46,
+        49
+      ]
+    },
+    {
+      "signo": "Libra",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Una crisis de llanto o un momento de profunda frustración sacudirá a tu pareja durante la tarde, obligándote a dejar de lado tus propios asuntos para brindar un refugio seguro. Escucha con paciencia infinita las quejas acumuladas sobre el entorno laboral sin interrumpir con consejos que nadie ha pedido todavía. Al final de la jornada, un abrazo prolongado y sin palabras sanará la angustia que hoy empaña el ambiente familiar.",
+      "amor_soltero": "El miedo a sufrir otra decepción amorosa actúa como un candado invisible que te impide responder los mensajes de alguien interesado en conocerte a fondo. Comprende que cada vínculo nuevo trae reglas distintas y no tienes por qué cargar con los errores de historias pasadas. Date la oportunidad de tomar un café sin prejuicios y descubre qué hay más allá de tus propias defensas.",
+      "dinero_trabajo": "Una negociación sobre tus honorarios profesionales se definirá hoy a favor tuyo si mantienes una postura firme y rechazas tarifas inferiores a tu experiencia. Exige lo que vale tu tiempo en esa reunión decisiva y no cedas ante presiones basadas en la falsa escasez de recursos. Valora tu esfuerzo con números claros sobre la mesa y defiende tu trabajo sin titubeos.",
+      "salud": "El estrés acumulado durante la semana se instalará directo en las cervicales, provocando una molestia aguda que te impedirá girar la cabeza con naturalidad. Aplica una compresa tibia sobre la nuca y realiza respiraciones profundas mientras exhalas toda la tensión retenida. Prioriza un baño caliente al terminar tus obligaciones para relajar los músculos del cuerpo.",
+      "consejo": "Mide tus palabras con esmero porque una crítica innecesaria destruye en segundos lo que tardó meses en construirse.",
+      "numeros": [
+        8,
+        14,
+        18,
+        33,
+        36,
+        46
+      ]
+    },
+    {
+      "signo": "Escorpio",
+      "fecha": "2027-01-02",
+      "amor_pareja": "La fase de luna menguante te invita a revisar qué cosas sostienes por costumbre y cuáles por amor. Lo que para ti es un detalle menor, para la otra persona puede ser una herida abierta. Esta noche, deja el celular lejos y dedica un rato solo a ustedes.",
+      "amor_soltero": "La fase de luna menguante remueve emociones viejas y te recuerda qué es lo que de verdad buscas. Un mensaje bien pensado vale más que diez mensajes impulsivos. Disfruta tu soltería: también es una etapa para quererte bonito.",
+      "dinero_trabajo": "Revisa tus gastos hormiga: ahí se te está escapando más de lo que crees. Arremángate y termina lo que dejaste a medias. Cierra el día con una lista de lo que sí lograste.",
+      "salud": "Tu cuerpo te está mandando señales que llevas días ignorando. Estírate al despertar y antes de dormir, aunque sean cinco minutos. Escúchate antes de que te tengas que detener a la fuerza.",
+      "consejo": "Ordena un rincón de tu casa y verás cómo se ordena tu cabeza.",
+      "numeros": [
+        2,
+        18,
+        22,
+        28,
+        33,
+        41
+      ]
+    },
+    {
+      "signo": "Sagitario",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Con la Luna en Escorpio, lo que callaste estos días pide salir, aunque sea despacio. No se trata de ganar la discusión, sino de entender de dónde viene la molestia. Un abrazo largo resuelve lo que las palabras todavía no saben decir.",
+      "amor_soltero": "La Luna en Escorpio te pone más magnético de lo normal, y alguien lo va a notar. Las señales están ahí; solo falta que dejes de fingir que no las ves. Hoy cierra una puerta para que pueda abrirse otra.",
+      "dinero_trabajo": "Una idea que traes guardada puede convertirse en dinero si la aterrizas. Aprender algo nuevo, aunque sea un rato, te abre puertas a mediano plazo. Cierra el día con una lista de lo que sí lograste.",
+      "salud": "Con el Sol en Capricornio, tu energía sube y baja más de lo normal. Respira hondo antes de reaccionar ante lo que te moleste. Lo poquito, hecho diario, es lo que más se nota.",
+      "consejo": "Celebra los avances pequeños; también son avances.",
+      "numeros": [
+        7,
+        11,
+        12,
+        15,
+        27,
+        49
+      ]
+    },
+    {
+      "signo": "Capricornio",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Tu pareja trae algo en la cabeza que todavía no te ha contado. Las parejas también se construyen equivocándose y volviendo a intentarlo. Esta noche, deja el celular lejos y dedica un rato solo a ustedes.",
+      "amor_soltero": "Te llega una invitación que tu flojera querrá rechazar. Tu forma de ser, sin filtros, es justo lo que atrae a la gente correcta. Lo que tenga que llegar, va a llegar, pero ayúdale un poquito.",
+      "dinero_trabajo": "Es buen día para ordenar tu agenda antes de que ella te ordene a ti. Corrige ese error pequeño antes de que se vuelva grande. Lo que hoy parece lento, mañana se nota.",
+      "salud": "El estrés se te está acumulando en el cuello y los hombros. Respira hondo antes de reaccionar ante lo que te moleste. Reírte también cuenta como medicina.",
+      "consejo": "Por cada crítica que te hagas hoy, recuerda dos cosas que haces bien.",
+      "numeros": [
+        6,
+        32,
+        36,
+        41,
+        43,
+        49
+      ]
+    },
+    {
+      "signo": "Acuario",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Hoy notarás que tu pareja necesita más espacio del que suele pedir. Cuidado con confundir cansancio con desinterés: no son lo mismo. No dejes para mañana el \"te quiero\" que tienes atorado.",
+      "amor_soltero": "Alguien que creías olvidado vuelve a aparecer en tus pensamientos o en tus mensajes. Si te gusta, dilo; quedarte con la duda pesa más que un no. Sal, aunque sea un rato: hoy la suerte está afuera, no en tu cuarto.",
+      "dinero_trabajo": "Es buen día para ordenar tu agenda antes de que ella te ordene a ti. Piensa dos veces antes de esa compra que se siente urgente. Cierra el día con una lista de lo que sí lograste.",
+      "salud": "Tu cuerpo te está mandando señales que llevas días ignorando. Respira hondo antes de reaccionar ante lo que te moleste. Lo poquito, hecho diario, es lo que más se nota.",
+      "consejo": "Lo que no depende de ti, suéltalo antes de que te pese.",
+      "numeros": [
+        16,
+        19,
+        37,
+        38,
+        42,
+        47
+      ]
+    },
+    {
+      "signo": "Piscis",
+      "fecha": "2027-01-02",
+      "amor_pareja": "Una charla sobre un viejo viaje planeado reabrirá una diferencia de opiniones que los obligará a ceder, terminando con un abrazo largo en la cocina que los une más. Aceptar que no todo debe resolverse bajo la misma perspectiva te otorga una paz inesperada. Deja de buscar la perfección en cada conversación compartida y abraza la naturalidad del afecto cotidiano.",
+      "amor_soltero": "Una carta escrita a mano y dejada en la puerta por alguien inesperado funciona como un mapa antiguo que te invita a descifrar un mapa secreto de intenciones. Responde con valentía a ese llamado sin temor a equivocarte de camino. Abre la puerta a la sorpresa antes de que la duda cierre esa ventana de oportunidad.",
+      "dinero_trabajo": "¿Por qué demoras tanto en aceptar la propuesta que llegó por medio de una amistad cercana? Contacta a esa persona hoy mismo y agenda la reunión pendiente para asegurar tu nueva fuente de ingresos.",
+      "salud": "Mientras el descanso profundo repara tus emociones más frágiles, la ansiedad intenta boicotear tu tranquilidad mental mediante pensamientos repetitivos. Bebe una infusión de manzanilla antes de dormir para aquietar el ruido interno. El bienestar verdadero nace cuando aprendes a poner límites claros al caos exterior.",
+      "consejo": "Acepta el cambio sin resistencia y descubre que la flexibilidad es la herramienta más poderosa para transformar tu destino cotidiano.",
+      "numeros": [
+        3,
+        8,
+        11,
+        12,
+        19,
+        37
+      ]
+    }
+  ]
+}
